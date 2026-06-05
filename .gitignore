@@ -1,0 +1,30 @@
+# Wi-Fi credentials (personal, not tracked)
+src/wifi_config.h
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolib/
+
+# Build artifacts
+*.o
+*.d
+*.a
+*.bin
+*.elf
+*.hex
+*.map
+*.srec
+*.obj
+*.lib
+*.lst
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
