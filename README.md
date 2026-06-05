@@ -40,10 +40,15 @@ The camera pin assignments match the XIAO ESP32S3 Sense's built-in camera interf
 
 ## Building & Flashing
 
+1. Copy `src/wifi_config.h.example` to `src/wifi_config.h` and fill in your Wi-Fi credentials.
+2. Build and flash:
+
 ```bash
 pio run -t upload
 pio device monitor
 ```
+
+> ⚠️ **`src/wifi_config.h` is gitignored** and will never be committed. The tracked `wifi_config.h.example` serves as a template.
 
 ## Usage
 
